@@ -46,10 +46,8 @@ all masked behind a Groth16 proof welded to an on-chain covenant — with the fu
 **[sidecoin.app](https://sidecoin.app)** · [repo](https://github.com/APECSdev/sidecoin) —
 web, mobile, and desktop wallets for eCash and its community of drivechains: trustless
 sidechains secured by Bitcoin's full SHA-256d hashrate via BIP-300 Hashrate Escrows and
-BIP-301 Blind Merged Mining. Desktop brings full node connectivity and hardware wallet
-support; mobile adds QR scanning, biometric auth, and lightweight SPV mode. The sidechain
-lineup spans BitNames, BitAssets, Thunder Network, Truthcoin, zSide, Photon, and
-CoinShift — with RISCy proposed at slot 3.
+BIP-301 Blind Merged Mining — the sidechain lineup spans: BitNames, BitAssets, Thunder
+Network, Truthcoin, zSide, Photon, and CoinShift — with RISCy proposed at slot 3.
 
 ### 🎮 Sidechain Arena
 
