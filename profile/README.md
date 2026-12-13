@@ -93,7 +93,7 @@ player has independently verified the assembled transaction.
 
 ## 🔮 What's Next?
 
-### 🖥️ RISCy
+### 🤖 RISCy
 
 **[riscy.network](https://riscy.network)** · [binaries](https://github.com/APECSdev/riscy-releases) —
 a Turing-complete RISC-V sidechain on eCash: write real programs, not just scripts. Built
