@@ -65,6 +65,9 @@ Formal protocol specifications, published as eCash Improvement Proposals:
   declared BN254 insecure, every deployed pool was superseded and fully migrated to
   BLS12-381 within one week, with our own powers-of-tau and all entropies destroyed.
 
+Every claim above links to its primary record — chain explorers, on-chain build records,
+or the research pages.
+
 ## 🚀 What's Next?
 
 Proposed at BIP-300 slot 3 — not yet activated:
@@ -73,14 +76,14 @@ Proposed at BIP-300 slot 3 — not yet activated:
 | --- | --- |
 | 🖥️ **[RISCy](https://riscy.network)** · [binaries](https://github.com/APECSdev/riscy-releases) | A Turing-complete RISC-V sidechain on eCash — write real programs, not just scripts |
 
-## 🏆 Origins & license
+## 🏆 Origins
 
 Hush Your Money took **1st place at BCHDevCon3** (September 2020) — the original
-[repository](https://github.com/BCHDEVCON3/hush-your-money) is preserved. Most flagship
-repos are MIT-licensed.
+[repository](https://github.com/BCHDEVCON3/hush-your-money) is preserved.
 
-Every claim above links to its primary record — chain explorers, on-chain build records,
-or the research pages.
+## 📄 License
+
+Most flagship repos are MIT-licensed.
 
 ## 📬 Reach us
 
