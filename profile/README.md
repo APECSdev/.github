@@ -39,9 +39,7 @@ wallet-connect hub, an MCP server, an ads auction, and a crypto-only sponsor pro
 most user-friendly privacy wallet for crypto newcomers. Shielded stablecoin payments, made
 simple: the first shielded pool for ParyonUSD (PUSD) on BCH — sender, receiver, and amount
 all masked behind a Groth16 proof welded to an on-chain covenant — with the full lifecycle
-(deploy, shield, transfer, unshield) live and confirmed on chipnet. The second rail: the
-first private stablecoin on Aleo — USDCx, issued by Circle via xReserve, backed 1:1 by
-USDC — proven entirely in-browser via SnarkVM.
+(deploy, shield, transfer, unshield) live and confirmed on Mainnet.
 
 ### ⛓️ Sidecoin
 
