@@ -24,7 +24,7 @@
   <a href="https://github.com/APECSdev/nito.cash/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-MIT-black?style=flat-square" alt="MIT license" /></a>
 </p>
 
-## 🧭 What We Build
+## 🧑‍💻 What We Build
 
 **[apecs.dev](https://apecs.dev)** is the platform — a permissionless, multi-chain home for
 P2P electronic-cash builders on UTXO networks: 10 chain Workspaces (Akash, Avalanche,
