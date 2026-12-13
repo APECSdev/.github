@@ -64,7 +64,7 @@ live now. More coming: a remix system that will let creators fork and theme exis
 the shielded-pool and PQAI STARK records, the CashFusion and CoinJoin surveys, the big
 privacy-money comparison, and the live playground.
 
-### 🔗 eCash Connect
+### 🪪 eCash Connect
 
 **[ecash-connect](https://github.com/APECSdev/ecash-connect)** — the canonical full
 specification. Scan a QR code, connect your wallet to any eCash platform: one Nostr
