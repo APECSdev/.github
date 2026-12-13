@@ -60,7 +60,7 @@ drivechain ecosystem. Every round is verifiable on-chain, with randomness derive
 block hashes and platform seeds. The first game, **Mempool Sprint** — a 3D mempool race,
 live now. More coming: a remix system that will let creators fork and theme existing games.
 
-## 🧪 Research
+## 🥼 Research
 
 ### 🤫 Hush Your Money
 
