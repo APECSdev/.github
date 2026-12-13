@@ -96,8 +96,6 @@ API keys to paste.
 
 ## 🚀 What's Next?
 
-Proposed at BIP-300 slot 3 — not yet activated:
-
 ### 🖥️ RISCy
 
 **[riscy.network](https://riscy.network)** · [binaries](https://github.com/APECSdev/riscy-releases) —
@@ -105,7 +103,7 @@ a Turing-complete RISC-V sidechain on eCash: write real programs, not just scrip
 on a fork of Nexa with an additional RISC-V virtual machine for general-purpose smart
 contract execution, secured by Bitcoin miners via Drivechain (BIP-300/301). Whitepaper,
 developer docs, and block explorer at riscy.network, docs.riscy.network, and
-explorer.riscy.network.
+explorer.riscy.network. Proposed at BIP-300 slot 3 — not yet activated.
 
 ## 🏆 Origins
 
