@@ -118,4 +118,4 @@ Most flagship repos are MIT-licensed.
 
 [hello@apecs.dev](mailto:hello@apecs.dev) · [apecs.dev](https://apecs.dev)
 
-**No accounts. No custodians. No permission.**
+**NO custodians. NO permission. NO bullshit.**
