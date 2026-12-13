@@ -79,7 +79,7 @@ from combinatorics instead of fixed denominations. It dissolves the leftover cha
 equal-amount shuffling cannot absorb, coordinated by a fully-decentralized, permissionless
 Rust daemon anyone can run over public Nostr relays.
 
-### ♻️ eCash Shuffle
+### 🔀 eCash Shuffle
 
 **[ecash-shuffle](https://github.com/APECSdev/ecash-shuffle)** — the canonical full
 specification. Mix ECX with strangers on a transparent chain: fixed-denomination
