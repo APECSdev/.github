@@ -57,9 +57,8 @@ CoinShift — with RISCy proposed at slot 3.
 
 **[sidechain.fun](https://sidechain.fun)** — provably fair on-chain gaming showcasing the
 drivechain ecosystem. Every round is verifiable on-chain, with randomness derived from
-block hashes and platform seeds. The first game, **Chain Runner**, challenges you to
-survive 10 consecutive lane obstacles, with your reward multiplier doubling each step you
-stay alive. More coming: a remix system that will let creators fork and theme existing games.
+block hashes and platform seeds. The first game, **Mempool Sprint** — a 3D mempool race,
+live now. More coming: a remix system that will let creators fork and theme existing games.
 
 ## 🧪 Research
 
