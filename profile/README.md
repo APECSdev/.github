@@ -9,8 +9,12 @@
 <p align="center"><strong>A Peer-to-Peer Electronic Cash System</strong></p>
 
 <p align="center">
+  Built in the open, deployed on public networks.
+</p>
+
+<p align="center">
   Wallets, zero-knowledge privacy rails, and drivechain infrastructure for UTXO-based
-  electronic cash — built in the open, deployed on public networks.
+  electronic cash.
 </p>
 
 <p align="center">
