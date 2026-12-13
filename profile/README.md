@@ -24,14 +24,14 @@
   <a href="https://github.com/APECSdev/nito.cash/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-MIT-black?style=flat-square" alt="MIT license" /></a>
 </p>
 
-## 🧭 What we build
+## 🧭 What We Build
 
 **[apecs.dev](https://apecs.dev)** is the platform — a permissionless, multi-chain home for
 P2P electronic-cash builders on UTXO networks: 10 chain Workspaces (Akash, Avalanche,
 Bitcoin, Bitcoin Cash, Dash, eCash, Flux, Monero, Nexa, RISCy), sandbox experiments, a
 wallet-connect hub, an MCP server, an ads auction, and a crypto-only sponsor program.
 
-## ✨ Featured projects
+## ✨ Featured Projects
 
 ### 💸 Nito.cash
 
@@ -91,7 +91,7 @@ CoinShuffle rounds over Nostr relays, with no coordinator to trust and no custod
 you. Players keep custody of their keys the whole time — nothing is signed until every
 player has independently verified the assembled transaction.
 
-## 🚀 What's Next?
+## 🔮 What's Next?
 
 ### 🖥️ RISCy
 
@@ -102,7 +102,7 @@ contract execution, secured by Bitcoin miners via Drivechain (BIP-300/301). Whit
 developer docs, and block explorer at riscy.network, docs.riscy.network, and
 explorer.riscy.network. Proposed at BIP-300 slot 3 — not yet activated.
 
-## 🏆 Origins
+## 📜 Origins
 
 Hush Your Money took **1st place at BCHDevCon3** (September 2020) — the original
 [repository](https://github.com/BCHDEVCON3/hush-your-money) is preserved.
@@ -111,7 +111,7 @@ Hush Your Money took **1st place at BCHDevCon3** (September 2020) — the origin
 
 Most flagship repos are MIT-licensed.
 
-## 📬 Reach us
+## 📬 Reach Us
 
 [hello@apecs.dev](mailto:hello@apecs.dev) · [apecs.dev](https://apecs.dev)
 
