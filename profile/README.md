@@ -43,16 +43,6 @@ all masked behind a Groth16 proof welded to an on-chain covenant — with the fu
 first private stablecoin on Aleo — USDCx, issued by Circle via xReserve, backed 1:1 by
 USDC — proven entirely in-browser via SnarkVM.
 
-### 🤫 Hush Your Money
-
-**[hushyourmoney.com](https://hushyourmoney.com)** · [repo](https://github.com/APECSdev/hushyourmoney) —
-Spend Privately. Fearlessly! The UTXO privacy research program: every claim carries its
-source, every measured quantity is marked, anything unmeasured is marked UNMEASURED. Two
-complementary pools by design — the multi-asset shielded pool live on Bitcoin Cash mainnet
-(BLS12-381, complete five-class action matrix run with real PUSD), and the post-quantum
-PQAI STARK pool on chipnet: no trusted setup, no ceremony. Around them, the CoinJoin
-lineage, the big privacy-money comparison table, and a live playground.
-
 ### ⛓️ Sidecoin
 
 **[sidecoin.app](https://sidecoin.app)** · [repo](https://github.com/APECSdev/sidecoin) —
