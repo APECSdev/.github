@@ -33,7 +33,7 @@ wallet-connect hub, an MCP server, an ads auction, and a crypto-only sponsor pro
 
 ## ✨ Featured Projects
 
-### 💸 Nito.cash
+### 💸 Nito Cash
 
 **[nito.cash](https://nito.cash)** · [repo](https://github.com/APECSdev/nito.cash) — the
 most user-friendly privacy wallet for crypto newcomers. Shielded stablecoin payments, made
