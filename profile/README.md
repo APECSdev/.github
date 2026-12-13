@@ -34,7 +34,14 @@ wallet-connect hub, an MCP server, an ads auction, and a crypto-only sponsor pro
 | 💸 **[Nito.cash](https://nito.cash)** · [repo](https://github.com/APECSdev/nito.cash) | The most user-friendly privacy wallet for crypto newcomers — shielded stablecoin payments on Bitcoin Cash, plus the first private stablecoin on Aleo (USDCx) |
 | 🤫 **[Hush Your Money](https://hushyourmoney.com)** · [repo](https://github.com/APECSdev/hushyourmoney) | The UTXO privacy research program — ZK pools, the CoinJoin lineage, and the big privacy-money comparison table. Every claim carries its source |
 | ⛓️ **[Sidecoin](https://sidecoin.app)** · [repo](https://github.com/APECSdev/sidecoin) | Web, mobile & desktop wallets for the eCash hard fork and its Bitcoin-secured sidechains — BIP-300 Hashrate Escrows, BIP-301 Blind Merged Mining |
-| 🎮 **[Sidechain Arena](https://sidechain.fun)** | Provably fair on-chain gaming showcasing the drivechain ecosystem — every round verifiable on-chain, starting with Chain Runner |
+
+## 🎮 Sidechain Arena
+
+**[sidechain.fun](https://sidechain.fun)** — provably fair on-chain gaming showcasing the
+drivechain ecosystem. Every round is verifiable on-chain, with randomness derived from
+block hashes and platform seeds. The first game, **Chain Runner**, challenges you to
+survive 10 consecutive lane obstacles, with your reward multiplier doubling each step you
+stay alive. More coming: a remix system that will let creators fork and theme existing games.
 
 ## 🧪 Research
 
