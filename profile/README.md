@@ -21,7 +21,7 @@
   <a href="https://hushyourmoney.com/research/shielded-pool"><img src="https://img.shields.io/badge/shielded_pool-BCH_mainnet_live-0AC18E?style=flat-square" alt="Shielded pool — live on BCH mainnet" /></a>
   <a href="https://hushyourmoney.com/research/pqai"><img src="https://img.shields.io/badge/post--quantum-STARK_pool-6366F1?style=flat-square" alt="Post-quantum STARK pool — no trusted setup" /></a>
   <a href="https://github.com/APECSdev/sidecoin"><img src="https://img.shields.io/badge/drivechains-BIP--300%2F301-F7931A?style=flat-square" alt="Drivechains — BIP-300/301" /></a>
-  <a href="https://github.com/APECSdev/nito.cash/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-MIT-black?style=flat-square" alt="MIT license" /></a>
+  <a href="https://github.com/APECSdev/nito.cash/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="MIT license" /></a>
 </p>
 
 ## 🧑‍💻 What We Build
