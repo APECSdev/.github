@@ -32,55 +32,32 @@ wallet-connect hub, an MCP server, an ads auction, and a crypto-only sponsor pro
 ### 💸 Nito.cash
 
 **[nito.cash](https://nito.cash)** · [repo](https://github.com/APECSdev/nito.cash) — the
-most user-friendly privacy wallet for crypto newcomers: shielded stablecoin payments,
-made simple. The headline build is the first shielded pool for ParyonUSD (PUSD) on BCH —
-sender, receiver, and amount all masked behind a Groth16 zero-knowledge proof split across
-five transaction inputs, with a CashToken-aware covenant independently enforcing the exact
-same transition on-chain. The full pool lifecycle — deploy, shield, private transfer,
-unshield — is live and confirmed on chipnet, and three chained shielded transfers settled
-in a single block.
-
-The second privacy rail: the first private stablecoin on Aleo — USDCx, issued by Circle
-via xReserve and backed 1:1 by USDC. The wallet derives an Aleo account locally from your
-own seed, shields the public bridge balance into the private rail in one button, and
-proves everything in-browser via SnarkVM — the full lifecycle passed a funded end-to-end
-acceptance on-chain.
+most user-friendly privacy wallet for crypto newcomers. Shielded stablecoin payments, made
+simple: the first shielded pool for ParyonUSD (PUSD) on BCH — sender, receiver, and amount
+all masked behind a Groth16 proof welded to an on-chain covenant — with the full lifecycle
+(deploy, shield, transfer, unshield) live and confirmed on chipnet. The second rail: the
+first private stablecoin on Aleo — USDCx, issued by Circle via xReserve, backed 1:1 by
+USDC — proven entirely in-browser via SnarkVM.
 
 ### 🤫 Hush Your Money
 
 **[hushyourmoney.com](https://hushyourmoney.com)** · [repo](https://github.com/APECSdev/hushyourmoney) —
-Spend Privately. Fearlessly! A free, open-source UTXO privacy research program and the
-technical reference for private payments on UTXO-based blockchains, built in the open and
-documented for third-party reviewers: every claim carries its source, every measured
-quantity is marked, and anything unmeasured is marked UNMEASURED.
-
-Two complementary pools by design. The shielded pool — a zero-knowledge pool for
-UTXO-based tokens, current generation BLS12-381 — is live on Bitcoin Cash mainnet, having
-run its complete five-class action matrix with real PUSD, conservation exact on every
-action. The PQAI STARK pool — the post-quantum one — rests on hash-only assumptions, with
-no trusted setup and no ceremony, and its full lifecycle is confirmed on public chipnet.
-
-Around them: the CoinJoin lineage (CashFusion and CoinJoin surveys, P2P fusion over
-Nostr, pool-native round daemons), the big privacy-money comparison table — Bitcoin Cash,
-Zcash, Monero and the rest, measured and cited side by side — and a live playground of
-experiments.
+Spend Privately. Fearlessly! The UTXO privacy research program: every claim carries its
+source, every measured quantity is marked, anything unmeasured is marked UNMEASURED. Two
+complementary pools by design — the multi-asset shielded pool live on Bitcoin Cash mainnet
+(BLS12-381, complete five-class action matrix run with real PUSD), and the post-quantum
+PQAI STARK pool on chipnet: no trusted setup, no ceremony. Around them, the CoinJoin
+lineage, the big privacy-money comparison table, and a live playground.
 
 ### ⛓️ Sidecoin
 
 **[sidecoin.app](https://sidecoin.app)** · [repo](https://github.com/APECSdev/sidecoin) —
-web, mobile, and desktop wallets supporting eCash and its community of drivechains:
-trustless sidechains secured by Bitcoin's full SHA-256d hashrate through BIP-300 Hashrate
-Escrows and BIP-301 Blind Merged Mining.
-
-Desktop (Tauri + Rust) brings full node connectivity, hardware wallet support, and
-BIP-300 deposit/withdrawal management. Mobile (React Native — Android via F-Droid, iOS)
-adds QR scanning, biometric auth, and lightweight SPV mode. The web wallet (Astro + Vue,
-coming soon) needs no install.
-
-The sidechain lineup: BitNames (decentralized naming), BitAssets (ERC-20-style tokens,
-NFTs, ICOs), Thunder Network (high-throughput scaling with fraud proofs), Truthcoin
-(Paul Sztorc's prediction markets), zSide (Zcash-style zero-knowledge proofs), Photon
-(post-quantum signatures), and CoinShift (cross-chain atomic swaps).
+web, mobile, and desktop wallets for eCash and its community of drivechains: trustless
+sidechains secured by Bitcoin's full SHA-256d hashrate via BIP-300 Hashrate Escrows and
+BIP-301 Blind Merged Mining. Desktop brings full node connectivity and hardware wallet
+support; mobile adds QR scanning, biometric auth, and lightweight SPV mode. The sidechain
+lineup spans BitNames, BitAssets, Thunder Network, Truthcoin, zSide, Photon, and
+CoinShift — with RISCy proposed at slot 3.
 
 ## 🎮 Sidechain Arena
 
@@ -116,30 +93,6 @@ Rust daemon anyone can run over public Nostr relays.
 specification. Scan a QR code, connect your wallet to any eCash platform: one Nostr
 identity, derived from your wallet's own seed, signed once per platform. No passwords, no
 API keys to paste.
-
-## 🔬 Proven on public networks
-
-- **The multi-asset shielded pool is live on Bitcoin Cash mainnet** — the complete
-  five-class action matrix (deposit-spawn → transfer → miner fee carved inside the proof →
-  public unshield → deposit-existing) has run with real PUSD, conservation exact on every
-  action — [the research record](https://hushyourmoney.com/research/shielded-pool).
-- **First private stablecoin on Aleo** — USDCx, issued by Circle via xReserve and backed
-  1:1 by USDC. A masked cross-account transfer (sender, receiver, and amount all hidden)
-  passed a funded end-to-end acceptance on-chain; all proving happens in-browser via
-  SnarkVM — [nito.cash](https://nito.cash).
-- **First shielded pool for ParyonUSD (PUSD) on BCH chipnet** — deploy, shield, private
-  transfer, and unshield all confirmed on-chain, and three chained shielded transfers
-  settled in a single block —
-  [the on-chain build record](https://github.com/APECSdev/nito.cash#nito-cash--private-payments-flagship-feature).
-- **Post-quantum privacy without a trusted setup** — the PQAI STARK pool: hash-only
-  assumptions, no ceremony, full lifecycle confirmed on public chipnet —
-  [the research record](https://hushyourmoney.com/research/pqai).
-- **When BN254 fell, we moved in a week** — after the 2026-12-06 security warning
-  declared BN254 insecure, every deployed pool was superseded and fully migrated to
-  BLS12-381 within one week, with our own powers-of-tau and all entropies destroyed.
-
-Every claim above links to its primary record — chain explorers, on-chain build records,
-or the research pages.
 
 ## 🚀 What's Next?
 
