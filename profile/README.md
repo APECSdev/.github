@@ -71,7 +71,7 @@ specification. Scan a QR code, connect your wallet to any eCash platform: one No
 identity, derived from your wallet's own seed, signed once per platform. No passwords, no
 API keys to paste.
 
-### 🔀 eCash Fusion
+### 🧬 eCash Fusion
 
 **[ecash-fusion](https://github.com/APECSdev/ecash-fusion)** — the canonical protocol
 home. Arbitrary amounts in, arbitrary amounts out: the variable-amount CoinJoin, privacy
