@@ -53,7 +53,7 @@ support; mobile adds QR scanning, biometric auth, and lightweight SPV mode. The 
 lineup spans BitNames, BitAssets, Thunder Network, Truthcoin, zSide, Photon, and
 CoinShift — with RISCy proposed at slot 3.
 
-## 🎮 Sidechain Arena
+### 🎮 Sidechain Arena
 
 **[sidechain.fun](https://sidechain.fun)** — provably fair on-chain gaming showcasing the
 drivechain ecosystem. Every round is verifiable on-chain, with randomness derived from
