@@ -69,15 +69,18 @@ stay alive. More coming: a remix system that will let creators fork and theme ex
 
 ## 🧪 Research
 
-Formal protocol specifications, published as eCash Improvement Proposals:
+### 🤫 Hush Your Money
 
-### ♻️ eCash Shuffle
+**[hushyourmoney.com/research](https://hushyourmoney.com/research)** — the research hub:
+the shielded-pool and PQAI STARK records, the CashFusion and CoinJoin surveys, the big
+privacy-money comparison, and the live playground.
 
-**[ecash-shuffle](https://github.com/APECSdev/ecash-shuffle)** — the canonical full
-specification. Mix ECX with strangers on a transparent chain: fixed-denomination
-CoinShuffle rounds over Nostr relays, with no coordinator to trust and no custodian to rob
-you. Players keep custody of their keys the whole time — nothing is signed until every
-player has independently verified the assembled transaction.
+### 🔗 eCash Connect
+
+**[ecash-connect](https://github.com/APECSdev/ecash-connect)** — the canonical full
+specification. Scan a QR code, connect your wallet to any eCash platform: one Nostr
+identity, derived from your wallet's own seed, signed once per platform. No passwords, no
+API keys to paste.
 
 ### 🔀 eCash Fusion
 
@@ -87,12 +90,13 @@ from combinatorics instead of fixed denominations. It dissolves the leftover cha
 equal-amount shuffling cannot absorb, coordinated by a fully-decentralized, permissionless
 Rust daemon anyone can run over public Nostr relays.
 
-### 🔗 eCash Connect
+### ♻️ eCash Shuffle
 
-**[ecash-connect](https://github.com/APECSdev/ecash-connect)** — the canonical full
-specification. Scan a QR code, connect your wallet to any eCash platform: one Nostr
-identity, derived from your wallet's own seed, signed once per platform. No passwords, no
-API keys to paste.
+**[ecash-shuffle](https://github.com/APECSdev/ecash-shuffle)** — the canonical full
+specification. Mix ECX with strangers on a transparent chain: fixed-denomination
+CoinShuffle rounds over Nostr relays, with no coordinator to trust and no custodian to rob
+you. Players keep custody of their keys the whole time — nothing is signed until every
+player has independently verified the assembled transaction.
 
 ## 🚀 What's Next?
 
